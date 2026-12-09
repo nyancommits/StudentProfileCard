@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F2E9E4"
@@ -32,7 +31,7 @@
                 <TextView
                     android:layout_width="341dp"
                     android:layout_height="wrap_content"
-                    android:background="#A5042BD7"
+                    android:background="#A5052CD7"
                     android:paddingHorizontal="10dp"
                     android:paddingVertical="4dp"
                     android:text="CREATE YOUR CARD"
@@ -51,6 +50,15 @@
                     android:minHeight="48dp" />
 
                 <EditText
+                    android:id="@+id/etCourse"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="Course"
+                    android:inputType="text"
+                    android:minHeight="48dp" />
+
+                <EditText
                     android:id="@+id/etYear"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -59,15 +67,6 @@
                     android:inputType="number"
                     android:minHeight="48dp"
                     android:textColorLink="#0F0E0E" />
-
-                <EditText
-                    android:id="@+id/etCourse"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:hint="Course"
-                    android:inputType="text"
-                    android:minHeight="48dp" />
 
                 <EditText
                     android:id="@+id/etEmail"
@@ -90,13 +89,5 @@
 
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
-
-        <ImageView
-            android:id="@+id/imageView"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            app:srcCompat="@android:drawable/btn_star_big_on"
-            tools:layout_editor_absoluteX="161dp"
-            tools:layout_editor_absoluteY="48dp" />
     </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>
